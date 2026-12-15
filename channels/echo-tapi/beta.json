@@ -1,19 +1,19 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.246",
+  "version": "0.9.252",
   "released": "2026-12-15",
-  "notes": "Überarbeitete Einrichtung. Sie können Nebenstellen direkt von der Telefonanlage laden, nach Namen oder Nummern suchen und die benötigten TAPI-Leitungen auswählen. Eigene Leitungsnamen und Durchwahlen bleiben erhalten.",
+  "notes": "Wenn Windows beim Wählen nach einer App für Telefonlinks fragt, können Sie jetzt „Linkus Desktop Client“ auswählen und mit „Immer“ als Standard festlegen. Unter Windows 11 auf ARM funktioniert die Wahl auch aus emulierten x64-Anwendungen.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.246/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "f9c3efedcd39edde025ea10dd5c31176283ca91fcb6ce72eca1fc979967e6438",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "e81abe4626260127994f243fd05f2c601060944bff4577c9bffeb13860a313af",
       "size": 65982464
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.246/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "5538be1f92a444be69a46d835a143cd8bd61f196a818c9ac1472d0df86912d81",
-      "size": 61726720
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "cae813b4924c7d0c8551c5a9b8a4045f43f56925fb887626c0043b465ed704f4",
+      "size": 61775872
     }
   }
 }
