@@ -1,19 +1,19 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.229",
+  "version": "0.9.242",
   "released": "2026-12-15",
-  "notes": "Erste Version über den Update-Kanal. Erweiterte Diagnose im Protokoll beim Wählen über Linkus.",
+  "notes": "Problem melden im Konfigurationsprogramm, Update-Prüfung, Datenschutz-Hinweis ergänzt.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.229/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "ac4c6479d0113f6592207ff8b36b5ad15ef23ad3cae7743b4b3eb568b7fe80fc",
-      "size": 65921024
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.242/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "5c70fc3660c418420554abbe2d78d9fe62919ce6547cde2785895cd95f950e9b",
+      "size": 65957888
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.229/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "52b12c2162ad2b4d134d88c1a165ddf1c77eb912bcfa4e8603d6ce2e9521fb1e",
-      "size": 61677568
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.242/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "d413f540f09454953da3a50b9e0a7feb8ee04ee93044961b83928ec28a5c645e",
+      "size": 61706240
     }
   }
 }
