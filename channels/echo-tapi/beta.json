@@ -1,0 +1,19 @@
+{
+  "product": "echo-tapi",
+  "channel": "beta",
+  "version": "0.9.229",
+  "released": "2026-12-15",
+  "notes": "Erste Version über den Update-Kanal. Erweiterte Diagnose im Protokoll beim Wählen über Linkus.",
+  "assets": {
+    "x64": {
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.229/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "ac4c6479d0113f6592207ff8b36b5ad15ef23ad3cae7743b4b3eb568b7fe80fc",
+      "size": 65921024
+    },
+    "arm64": {
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.229/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "52b12c2162ad2b4d134d88c1a165ddf1c77eb912bcfa4e8603d6ce2e9521fb1e",
+      "size": 61677568
+    }
+  }
+}
