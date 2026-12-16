@@ -1,19 +1,19 @@
 {
   "product": "echo-tapi",
   "channel": "stable",
-  "version": "0.9.242",
-  "released": "2026-12-15",
-  "notes": "Problem melden im Konfigurationsprogramm, Update-Prüfung, Datenschutz-Hinweis ergänzt.",
+  "version": "0.9.252",
+  "released": "2026-12-16",
+  "notes": "Wenn Windows beim Wählen nach einer App für Telefonlinks fragt, können Sie jetzt „Linkus Desktop Client“ auswählen und mit „Immer“ als Standard festlegen. Unter Windows 11 auf ARM funktioniert die Wahl auch aus emulierten x64-Anwendungen.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.242/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "5c70fc3660c418420554abbe2d78d9fe62919ce6547cde2785895cd95f950e9b",
-      "size": 65957888
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "e81abe4626260127994f243fd05f2c601060944bff4577c9bffeb13860a313af",
+      "size": 65982464
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.242/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "d413f540f09454953da3a50b9e0a7feb8ee04ee93044961b83928ec28a5c645e",
-      "size": 61706240
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "cae813b4924c7d0c8551c5a9b8a4045f43f56925fb887626c0043b465ed704f4",
+      "size": 61775872
     }
   }
 }
