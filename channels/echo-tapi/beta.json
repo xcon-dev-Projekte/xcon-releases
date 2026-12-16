@@ -1,18 +1,18 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.252",
-  "released": "2026-12-15",
-  "notes": "Wenn Windows beim Wählen nach einer App für Telefonlinks fragt, können Sie jetzt „Linkus Desktop Client“ auswählen und mit „Immer“ als Standard festlegen. Unter Windows 11 auf ARM funktioniert die Wahl auch aus emulierten x64-Anwendungen.",
+  "version": "0.9.254",
+  "released": "2026-12-16",
+  "notes": "Diese Diagnose-Beta hilft bei Fehler 1155 beim Wählen aus Outlook oder anderen TAPI-Anwendungen. Das Protokoll zeigt, ob Windows für die Aktion „Öffnen“ und die Standardaktion dieselbe App findet und ob der Treiber den Telefonlink an Windows übergeben hat. Es gibt keinen zweiten Wählversuch.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "e81abe4626260127994f243fd05f2c601060944bff4577c9bffeb13860a313af",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.254/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "f6e6dea80236b3f61359d8d971ccfae48f05d9f4b54cace178951d7ef0e35fb8",
       "size": 65982464
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.252/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "cae813b4924c7d0c8551c5a9b8a4045f43f56925fb887626c0043b465ed704f4",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.254/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "69ec60b3b1605ce67be845406b95e6b8983f59a212ae44d383a8dacf7329d434",
       "size": 61775872
     }
   }
