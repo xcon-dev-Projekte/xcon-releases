@@ -1,19 +1,19 @@
 {
   "product": "3cx-tapi",
-  "version": "1.0.136",
+  "version": "1.0.140",
   "channel": "beta",
   "released": "2026-12-17",
-  "notes": "Interne Anrufe zeigen die anrufende Nebenstelle, wenn 3CX im Rufnummernfeld die eigene Nummer meldet und die Gegenstelle eindeutig erkennbar ist. Bei interner Wahl über TAPI erhält die angerufene Leitung eine eigene Anrufmeldung. Auf Terminalservern bleiben beide Gesprächsseiten getrennt.",
+  "notes": "Bei internen TAPI-Rückrufen bleibt der Anruf aktiv, wenn 3CX während der Wahl das Gerät wechselt. Ein Abbruch stoppt die Wahl auf allen beteiligten Geräten der eigenen Nebenstelle. Nach dem Auflegen springt die Anzeige nicht mehr auf „Wählen“ zurück. Fehlt die Anrufernummer, ergänzt der Treiber sie nur, wenn 3CX die anrufende Nebenstelle für dieses Gespräch eindeutig bestätigt. Unterdrückte Nummern bleiben verborgen.",
   "assets": {
     "x64": {
-      "size": 57651200,
-      "sha256": "f80ef6e01d065f27f860e1840d94874e3cf23661399adea1d3576778543cc559",
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.136/xcontsp-3cx-x64.msi"
+      "size": 57643008,
+      "sha256": "32d6b2f6ad3cd05141c0f2d341019a22bc91ed0c82ba26483ff1a1d9258cf00f",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.140/xcontsp-3cx-x64.msi"
     },
     "arm64": {
-      "size": 52600832,
-      "sha256": "4853184a930454c603539d512d241ec289a3e91e8b491b5d0bd8143f5eeac44a",
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.136/xcontsp-3cx-arm64.msi"
+      "size": 52617216,
+      "sha256": "be074d529999696bd8bfce59cb0fcb927221ab4d51221527d0dc8ee2728106cb",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.140/xcontsp-3cx-arm64.msi"
     }
   }
 }
