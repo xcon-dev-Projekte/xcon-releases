@@ -1,19 +1,19 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.256",
+  "version": "0.9.261",
   "released": "2026-12-17",
-  "notes": "Jeder TAPI-Anruf erhält eine eigene ID. Damit können CRM-Anwendungen aufeinanderfolgende Anrufe derselben Nummer an derselben Durchwahl unterscheiden. Die erweiterte Diagnose für den Outlook-Wählfehler 1155 bleibt enthalten.",
+  "notes": "Neu für Terminalserver ist die Option „Am RDP-Client wählen“ pro Leitung. TAPI und CRM bleiben am Server, Linkus Desktop und Headset laufen am Windows-PC. Dafür das separate Paket XCON-Linkus-RDP derselben Version im Windows-Benutzerprofil am PC installieren, Linkus als TEL-Standard festlegen, die Nebenstelle koppeln und die klassische Remotedesktopverbindung (mstsc.exe) neu aufbauen. Die Anleitung im TAPI-Paket beschreibt die Einrichtung. Bestehende Leitungen behalten ihren Wahlweg. Beta für den Pilotbetrieb. Die Abnahme mit parallelen RDP-Sitzungen und echten Anrufen steht noch aus.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.256/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "be686c1f09fc79ef2c17988c928f996244295efe933cf73ac9f5b6d6b7fa1f8b",
-      "size": 65982464
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.261/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "9f326f7b23acc8c1ea1830090b45b1e8448cc264c5d562ec2ea39530ef1e532f",
+      "size": 65998848
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.256/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "22541b024129851c87503717662925331851731314b29d6cc7d228dcee78f795",
-      "size": 61775872
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.261/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "e5ae552d4f42bad4094c2fddaae2083c592ce099206cd4b7464d4e5bc5d98d67",
+      "size": 61784064
     }
   }
 }
