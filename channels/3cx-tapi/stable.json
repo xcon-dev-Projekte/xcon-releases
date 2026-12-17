@@ -1,0 +1,19 @@
+{
+  "product": "3cx-tapi",
+  "version": "1.0.140",
+  "channel": "stable",
+  "released": "2026-12-17",
+  "notes": "Bei internen TAPI-Rückrufen bleibt der Anruf aktiv, wenn 3CX während der Wahl das Gerät wechselt. Ein Abbruch stoppt die Wahl auf allen beteiligten Geräten der eigenen Nebenstelle. Nach dem Auflegen springt die Anzeige nicht mehr auf „Wählen“ zurück. Fehlt die Anrufernummer, ergänzt der Treiber sie nur, wenn 3CX die anrufende Nebenstelle für dieses Gespräch eindeutig bestätigt. Unterdrückte Nummern bleiben verborgen.",
+  "assets": {
+    "x64": {
+      "size": 57643008,
+      "sha256": "32d6b2f6ad3cd05141c0f2d341019a22bc91ed0c82ba26483ff1a1d9258cf00f",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.140/xcontsp-3cx-x64.msi"
+    },
+    "arm64": {
+      "size": 52617216,
+      "sha256": "be074d529999696bd8bfce59cb0fcb927221ab4d51221527d0dc8ee2728106cb",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.140/xcontsp-3cx-arm64.msi"
+    }
+  }
+}
