@@ -1,18 +1,18 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.254",
-  "released": "2026-12-16",
-  "notes": "Diese Diagnose-Beta hilft bei Fehler 1155 beim Wählen aus Outlook oder anderen TAPI-Anwendungen. Das Protokoll zeigt, ob Windows für die Aktion „Öffnen“ und die Standardaktion dieselbe App findet und ob der Treiber den Telefonlink an Windows übergeben hat. Es gibt keinen zweiten Wählversuch.",
+  "version": "0.9.256",
+  "released": "2026-12-17",
+  "notes": "Jeder TAPI-Anruf erhält eine eigene ID. Damit können CRM-Anwendungen aufeinanderfolgende Anrufe derselben Nummer an derselben Durchwahl unterscheiden. Die erweiterte Diagnose für den Outlook-Wählfehler 1155 bleibt enthalten.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.254/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "f6e6dea80236b3f61359d8d971ccfae48f05d9f4b54cace178951d7ef0e35fb8",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.256/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "be686c1f09fc79ef2c17988c928f996244295efe933cf73ac9f5b6d6b7fa1f8b",
       "size": 65982464
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.254/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "69ec60b3b1605ce67be845406b95e6b8983f59a212ae44d383a8dacf7329d434",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.256/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "22541b024129851c87503717662925331851731314b29d6cc7d228dcee78f795",
       "size": 61775872
     }
   }
