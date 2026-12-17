@@ -1,19 +1,19 @@
 {
   "product": "echo-tapi",
   "channel": "beta",
-  "version": "0.9.261",
+  "version": "0.9.265",
   "released": "2026-12-17",
-  "notes": "Neu für Terminalserver ist die Option „Am RDP-Client wählen“ pro Leitung. TAPI und CRM bleiben am Server, Linkus Desktop und Headset laufen am Windows-PC. Dafür das separate Paket XCON-Linkus-RDP derselben Version im Windows-Benutzerprofil am PC installieren, Linkus als TEL-Standard festlegen, die Nebenstelle koppeln und die klassische Remotedesktopverbindung (mstsc.exe) neu aufbauen. Die Anleitung im TAPI-Paket beschreibt die Einrichtung. Bestehende Leitungen behalten ihren Wahlweg. Beta für den Pilotbetrieb. Die Abnahme mit parallelen RDP-Sitzungen und echten Anrufen steht noch aus.",
+  "notes": "Nebenstellen und RDP-Leitungen mit einem Klick auswählen. In Schritt 3 lassen sich auch nur die Suchtreffer markieren. In Schritt 4 können Sie alle geeigneten Leitungen für RDP auswählen. Nach dem Speichern in Schritt 5 exportiert „Alle Codes exportieren…“ die Kopplungscodes der gewählten Anlage als CSV. Die Datei enthält vertrauliche Codes im Klartext. Bitte nur den eigenen Code an die jeweilige Person weitergeben und die CSV nach der Verteilung löschen.",
   "assets": {
     "x64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.261/XCON-TAPI-for-Yeastar-x64.msi",
-      "sha256": "9f326f7b23acc8c1ea1830090b45b1e8448cc264c5d562ec2ea39530ef1e532f",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.265/XCON-TAPI-for-Yeastar-x64.msi",
+      "sha256": "421351be25cb67ed549cc2d280e985115c97d90341cb098beadd1251ba2db6e4",
       "size": 65998848
     },
     "arm64": {
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.261/XCON-TAPI-for-Yeastar-ARM64.msi",
-      "sha256": "e5ae552d4f42bad4094c2fddaae2083c592ce099206cd4b7464d4e5bc5d98d67",
-      "size": 61784064
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/echo-tapi-v0.9.265/XCON-TAPI-for-Yeastar-ARM64.msi",
+      "sha256": "3e8f4314765cc64b21f7baa23bffce1de2103f2d52352a987e33aa9c76fa47af",
+      "size": 61788160
     }
   }
 }
