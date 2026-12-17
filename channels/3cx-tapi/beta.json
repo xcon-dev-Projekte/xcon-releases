@@ -1,19 +1,19 @@
 {
   "product": "3cx-tapi",
-  "version": "1.0.133",
+  "version": "1.0.136",
   "channel": "beta",
   "released": "2026-12-17",
-  "notes": "Erste Beta von xcon TAPI für 3CX V20. Die neue Oberfläche führt Sie durch die Einrichtung der Nebenstellen und Leitungen. Über „Problem melden“ können Sie nach eigener Prüfung einen Protokollausschnitt mitsenden. Unter „Wartung“ können Sie nach signierten Updates suchen. Für den Umstieg von Version 1.0.126.0 installieren Sie das passende MSI einmal manuell. Schließen Sie vorher alle TAPI-Anwendungen in allen Sitzungen. Die Installation startet den Windows-Dienst „Telefonie“ neu.",
+  "notes": "Interne Anrufe zeigen die anrufende Nebenstelle, wenn 3CX im Rufnummernfeld die eigene Nummer meldet und die Gegenstelle eindeutig erkennbar ist. Bei interner Wahl über TAPI erhält die angerufene Leitung eine eigene Anrufmeldung. Auf Terminalservern bleiben beide Gesprächsseiten getrennt.",
   "assets": {
     "x64": {
-      "size": 57634816,
-      "sha256": "397beac186156f3b918db68d3c176491fc097521f4601b87102b682b43e4e3b3",
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.133/xcontsp-3cx-x64.msi"
+      "size": 57651200,
+      "sha256": "f80ef6e01d065f27f860e1840d94874e3cf23661399adea1d3576778543cc559",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.136/xcontsp-3cx-x64.msi"
     },
     "arm64": {
-      "size": 52596736,
-      "sha256": "337b53dc4d762dacccdc6ecd705b66734aca80ae6c83dde649d90ece051996ea",
-      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.133/xcontsp-3cx-arm64.msi"
+      "size": 52600832,
+      "sha256": "4853184a930454c603539d512d241ec289a3e91e8b491b5d0bd8143f5eeac44a",
+      "url": "https://github.com/xcon-dev-Projekte/xcon-releases/releases/download/3cx-tapi-v1.0.136/xcontsp-3cx-arm64.msi"
     }
   }
 }
